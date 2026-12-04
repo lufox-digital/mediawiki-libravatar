@@ -116,5 +116,5 @@ __ http://pear.php.net/package/Services_Libravatar
 Author
 ======
 
-Christian Weiske, christian.weiske@netresearch.de
+Christian Weiske, christian.weiske@lufox.de
 Philipp Spitzer, philipp.spitzer@winterrodeln.org
