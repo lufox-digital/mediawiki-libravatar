@@ -9,7 +9,7 @@
  *
  * @category MediaWiki
  * @package  Libravatar
- * @author   Christian Weiske <christian.weiske@netresearch.de>
+ * @author   Christian Weiske <christian.weiske@lufox.de>
  * @author   Philipp Spitzer <philipp.spitzer@winterrodeln.org>
  * @license  AGPL http://www.gnu.org/licenses/agpl.txt
  * @link     http://www.mediawiki.org/wiki/Extension:Libravatar

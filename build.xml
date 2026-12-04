@@ -29,7 +29,7 @@
         <element name="version" value="${version}"/>
         <element name="authors">
           <element name="Christian Weiske">
-            <element name="e-mail" value="christian.weiske@netresearch.de"/>
+            <element name="e-mail" value="christian.weiske@lufox.de"/>
           </element>
         </element>
       </metadata>
